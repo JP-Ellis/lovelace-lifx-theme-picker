@@ -20,7 +20,7 @@ const SCHEMA = [
         mode: "dropdown",
         options: THEME_NAMES.map((n) => ({
           value: n,
-          label: n.replace(/_/g, " "),
+          label: n.replace(/_/gu, " "),
         })),
       },
     },

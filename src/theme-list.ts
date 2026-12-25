@@ -83,7 +83,7 @@ export class LifxThemeList extends LitElement {
   private _renderRow(name: string) {
     const palette = this.palettes[name] ?? [];
     const isSelected = name === this.selected;
-    const label = name.replace(/_/g, " ");
+    const label = name.replace(/_/gu, " ");
     return html`
       <div
         class="row ${isSelected ? "selected" : ""}"

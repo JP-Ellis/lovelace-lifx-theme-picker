@@ -113,7 +113,7 @@ test.describe("lifx-theme-picker — selecting a theme", () => {
     const firstRow = page.locator(".row").first();
     await firstRow.click();
 
-    await expect(firstRow).toHaveClass(/selected/);
+    await expect(firstRow).toHaveClass(/selected/u);
     await expect(firstRow).toHaveAttribute("aria-selected", "true");
     await expect(page.locator(".preview-title")).toHaveText("autumn");
   });
