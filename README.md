@@ -43,7 +43,9 @@ LIFX bulbs actually does when it paints a theme across a zone.
 
 1. Download `lifx-theme-picker.js` from the latest
    [release](https://github.com/JP-Ellis/lovelace-lifx-theme-picker/releases).
+
 2. Copy it to `<config>/www/community/lovelace-lifx-theme-picker/`.
+
 3. Add a Lovelace resource:
 
    ```yaml
