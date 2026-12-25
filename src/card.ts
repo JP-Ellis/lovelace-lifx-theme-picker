@@ -243,7 +243,7 @@ export class LifxThemePickerCard extends LitElement {
             ></lifx-mesh-preview>
             <div class="preview-overlay">
               <div class="preview-title">
-                ${selected ? selected.replace(/_/g, " ") : "Pick a theme"}
+                ${selected ? selected.replace(/_/gu, " ") : "Pick a theme"}
               </div>
               <div class="preview-meta">
                 <span

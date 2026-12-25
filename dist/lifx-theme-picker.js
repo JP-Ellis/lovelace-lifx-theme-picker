@@ -17,7 +17,7 @@ function e(e,t,a,r){var i,o=arguments.length,s=o<3?t:null===r?r=Object.getOwnPro
       <div class="list" role="listbox" aria-label="LIFX themes">
         ${this.themes.map(e=>this._renderRow(e))}
       </div>
-    `}_renderRow(e){const t=this.palettes[e]??[],a=e===this.selected,r=e.replace(/_/g," ");return F`
+    `}_renderRow(e){const t=this.palettes[e]??[],a=e===this.selected,r=e.replace(/_/gu," ");return F`
       <div
         class="row ${a?"selected":""}"
         role="option"
@@ -111,7 +111,7 @@ function e(e,t,a,r){var i,o=arguments.length,s=o<3?t:null===r?r=Object.getOwnPro
             ></lifx-mesh-preview>
             <div class="preview-overlay">
               <div class="preview-title">
-                ${e?e.replace(/_/g," "):"Pick a theme"}
+                ${e?e.replace(/_/gu," "):"Pick a theme"}
               </div>
               <div class="preview-meta">
                 <span
@@ -209,7 +209,7 @@ function e(e,t,a,r){var i,o=arguments.length,s=o<3?t:null===r?r=Object.getOwnPro
         max-height: 260px;
       }
     }
-  `,e([ce({attribute:!1})],Wr.prototype,"hass",void 0),e([ue()],Wr.prototype,"_config",void 0),e([ue()],Wr.prototype,"_selected",void 0),e([ue()],Wr.prototype,"_palettes",void 0),e([ue()],Wr.prototype,"_busy",void 0),e([ue()],Wr.prototype,"_error",void 0),Wr=e([he("lifx-theme-picker")],Wr);const Vr=[{name:"entity",selector:{entity:{domain:"light"}}},{name:"area_id",selector:{area:{}}},{name:"name",selector:{text:{}}},{name:"default_theme",selector:{select:{mode:"dropdown",options:Fr.map(e=>({value:e,label:e.replace(/_/g," ")}))}}},{name:"transition",selector:{number:{min:0,max:60,step:.5,mode:"box"}}},{name:"power_on",selector:{boolean:{}}}];let Xr=class extends ne{constructor(){super(...arguments),this._computeLabel=e=>{switch(e.name){case"entity":return"Light entity (optional if area is set)";case"area_id":return"Area (optional if entity is set)";case"name":return"Card title";case"default_theme":return"Default theme";case"transition":return"Transition (seconds)";case"power_on":return"Power on if off";default:return e.name}}}setConfig(e){this._config=e}_valueChanged(e){const t=e.detail.value;this.dispatchEvent(new CustomEvent("config-changed",{detail:{config:t},bubbles:!0,composed:!0}))}render(){if(!this.hass||!this._config)return F``;const e={...Br,...this._config};return F`
+  `,e([ce({attribute:!1})],Wr.prototype,"hass",void 0),e([ue()],Wr.prototype,"_config",void 0),e([ue()],Wr.prototype,"_selected",void 0),e([ue()],Wr.prototype,"_palettes",void 0),e([ue()],Wr.prototype,"_busy",void 0),e([ue()],Wr.prototype,"_error",void 0),Wr=e([he("lifx-theme-picker")],Wr);const Vr=[{name:"entity",selector:{entity:{domain:"light"}}},{name:"area_id",selector:{area:{}}},{name:"name",selector:{text:{}}},{name:"default_theme",selector:{select:{mode:"dropdown",options:Fr.map(e=>({value:e,label:e.replace(/_/gu," ")}))}}},{name:"transition",selector:{number:{min:0,max:60,step:.5,mode:"box"}}},{name:"power_on",selector:{boolean:{}}}];let Xr=class extends ne{constructor(){super(...arguments),this._computeLabel=e=>{switch(e.name){case"entity":return"Light entity (optional if area is set)";case"area_id":return"Area (optional if entity is set)";case"name":return"Card title";case"default_theme":return"Default theme";case"transition":return"Transition (seconds)";case"power_on":return"Power on if off";default:return e.name}}}setConfig(e){this._config=e}_valueChanged(e){const t=e.detail.value;this.dispatchEvent(new CustomEvent("config-changed",{detail:{config:t},bubbles:!0,composed:!0}))}render(){if(!this.hass||!this._config)return F``;const e={...Br,...this._config};return F`
       <ha-form
         .hass=${this.hass}
         .data=${e}
